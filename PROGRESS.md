@@ -1,0 +1,10 @@
+# Progress log
+
+### 2026-12-13 (Asia/Kolkata)
+- Did: Copied the essential server files (68,142 files, 50 GB, Rain100H left out) into one folder and checked it against the originals; all but one file matched. Started the download to the laptop.
+- Did: Checked the v1.5 Rain100H NAFNet config script (official GoPro recipe and network; SETUP OK on mock folders) and wrote Adi's run guide (docs/rain100h/Rain100H_NAFNet_run_guide_Adi_v1.5.pdf). IR-SDE on Rain100H ended at iteration 295,179 because of an epoch rounding quirk.
+- Did: Found that copying the guide's step 2 box with its line breaks lost overwrote rain_split.py and the unused v1.4 config on the server with a conda error message; gave single-line commands instead. split.json is unchanged.
+- Status: Slow
+- Next: Adi runs the one-line v1.5 config command (needs SETUP OK), then starts NAFNet training once GPU 0 has room.
+- Deadline: none known
+- Blockers: GPU 0 has only about 14 GB free (another group's covert_fl job is using about 25 GB; we need 23,000 MiB). rain_split.py needs Ananth's original. Ananth must confirm v1.5 is final and that the IR-SDE convergence check is finished.
