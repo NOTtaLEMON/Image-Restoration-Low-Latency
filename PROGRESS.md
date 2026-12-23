@@ -1,5 +1,12 @@
 # Progress log
 
+### 2026-12-23 (Asia/Kolkata)
+- Did: Checked for accepted CVPR 2027 workshops to present the GoPro paper. The official list is not posted yet, so nothing was shortlisted (report in docs/workshop_check_cvpr2027.md, in the project folder outside this repo).
+- Status: On track
+- Next: Re-run the workshop check in mid-January 2027, when workshop websites are due.
+- Deadline: TMLR submission, mid-January 2027
+- Blockers: CVPR 2027 workshop list not published.
+
 ### 2026-12-18 (Asia/Kolkata)
 - Did: Added three slides to the ElevateX deck (docs/elevatex_ppt_v5.pdf/.pptx), built from docs/ALL_RESULTS_gopro_sidd_rain100h.md: "Three degradations, three regimes" (PSNR/LPIPS of D, G and the global blend on GoPro, SIDD, Rain100H), "No spatial gate beats a single global weight" (every gate's gain over the blend), and a technical backup after Thank you on the two-number rule.
 - Status: On track
